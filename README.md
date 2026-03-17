@@ -21,24 +21,25 @@ NestJS stores results in PostgreSQL (client_stats & alerts)
 ## Project Structure
 
 
+```text
 anomaly-detection/
-├── src/
-│ ├── analytics/ # ML integration and metrics logic
-│ ├── alerts/ # Alert generation for anomalies
-│ ├── auth/ # Authentication & authorization
-│ ├── clients/ # Client (KYC / profiling)
-│ ├── transactions/ # Transaction data handling
-│ ├── users/ # System users
-│ ├── watchlist/ # High-risk entities
-│ ├── database/ # DB configuration
-│ ├── main.ts
-│ └── ...
-├── ml/ # Python ML microservice
-│ ├── app.py
-│ ├── predict_anomalies.py
-│ ├── requirements.txt
-│ └── start_model.sh
+├── src/                      # NestJS backend
+│   ├── analytics/            # ML integration and metrics
+│   ├── alerts/               # Anomaly alerts
+│   ├── auth/                 # Authentication & authorization
+│   ├── clients/              # Client profiling (KYC)
+│   ├── transactions/         # Transaction handling
+│   ├── users/                # System users
+│   ├── watchlist/            # High-risk entities
+│   ├── database/             # Database config
+│   └── main.ts
+├── ml/                       # Python ML microservice
+│   ├── app.py
+│   ├── predict_anomalies.py
+│   ├── requirements.txt
+│   └── start_model.sh
 └── package.json
+```
 
 
 ## Getting Started
